@@ -55,7 +55,7 @@ I am always looking for highly motivated Master and Ph.D. students who have exce
 <div style="height: 300px; overflow-y: auto; padding: 10px; background-color: white; color: black; font-family: -apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif; line-height: 1.8;">
 
 
-
+<p>- <strong>2026.12</strong>: &nbsp;🎉🎉 One paper is accepted by SIGGRAPH ASIA 2026, congratulations to Jiaming Tan.</p>
 <p>- <strong>2026.08</strong>: &nbsp;🎉🎉 Four papers are accepted by EMNLP, congratulations to Haoyu ZHANG, Xintong ZHANG, Xiaomeng FAN and Pengxiang LI.</p>
 <p>- <strong>2026.07</strong>: &nbsp;🎉🎉 One paper is accepted by ACM MM, congratulations to Xu CHEN & Rui GAO.</p>
 <p>- <strong>2026.06</strong>: &nbsp;🎉🎉 One paper is accepted by RA-L, congratulations to Quan CHEN.</p>
@@ -115,6 +115,28 @@ I am always looking for highly motivated Master and Ph.D. students who have exce
 
 <div class="publications-scrollbox">
 
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">SIGGRAPH ASIA 2026</div><img src='images/pipeline/SIGGRAPHAISA2026_Tan.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Reliability-Prioritized Fine-Grained Generation in Multimodal Large Language Models**
+- Xiaomeng Fan, Wei Wu, **Yuwei Wu**, Zhi Gao, Shiyu Luo, Mingyang Gao, Haoyu Zhao, Zhenxin Diao, Yuxuan Ba, Lijia Feng, Yunde Jia, and Mehrtash Harandi
+- EMNLP 2026
+
+  [[PDF](../paper/EMNLP2026_FanXiaomegn.pdf)] [[Project](https://github.com/WeiWu2025/GranFact)]
+</div>
+</div>
+
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/pipeline/EMNLP2026_FanXiaomeng.png' alt="sym" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+**Interactive Panoramic World Exploration via Camera Control**
+- Jiaming Tan, Zhen Li, Shuwei Shi, Minggui Teng, Siqi Yang, **Yuwei Wu**, Bo Zheng, Kaipeng Zhang, Chuanhao Li
+- SIGGRAPH AISA 2026
+
+  [[PDF](../paper/SIGGRAPH_Asia_2026_Tan.pdf)] [[Project](https://alaya-lab.github.io/MUGEN)]
+</div>
+</div>
 
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">EMNLP 2026</div><img src='images/pipeline/EMNLP2026_FanXiaomeng.png' alt="sym" width="100%"></div></div>
